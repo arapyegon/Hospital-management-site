@@ -1,0 +1,327 @@
+{% extends 'base.html' %}
+{% block content %}
+    <!-- Page Title -->
+    <div class="page-title">
+      <div class="breadcrumbs">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#"><i class="bi bi-house"></i> Home</a></li>
+{#            <li class="breadcrumb-item"><a href="#">Category</a></li>#}
+            <li class="breadcrumb-item active current">Testimonials</li>
+          </ol>
+        </nav>
+      </div>
+
+      <div class="title-wrapper">
+        <h1>Testimonials</h1>
+        <p>Hear what our patients have to say about their experiences with us. Real stories from people who trust our care.</p>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Featured Testimonials Section -->
+    <section id="featured-testimonials" class="featured-testimonials section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="testimonials-slider swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "slidesPerView": 1,
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "navigation": {
+                "nextEl": ".swiper-button-next",
+                "prevEl": ".swiper-button-prev"
+              }
+            }
+          </script>
+
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row">
+                  <div class="col-lg-8">
+                    <h2>Excellent Patient Care</h2>
+                    <p>
+                      The doctors here truly care about their patients. They took the time to explain my treatment and made me feel comfortable every step of the way
+                    </p>
+
+                    <div class="profile d-flex align-items-center">
+                      <img src="../static/img/person/person-m-7.webp" class="profile-img" alt="">
+                      <div class="profile-info">
+                        <h3>Saul Goodman</h3>
+                        <span>Client</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 d-none d-lg-block">
+                    <div class="featured-img-wrapper">
+                      <img src="../static/img/person/person-m-7.webp" class="featured-img" alt="">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Testimonial Item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row">
+                  <div class="col-lg-8">
+                    <h2>Professional & Friendly Staff</h2>
+                    <p>
+                      I received excellent care during my surgery. The staff was friendly, professional, and always helpful
+                    </p>
+                    <div class="profile d-flex align-items-center">
+                      <img src="../static/img/person/person-f-8.webp" class="profile-img" alt="">
+                      <div class="profile-info">
+                        <h3>Sara Wilsson</h3>
+                        <span>Designer</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 d-none d-lg-block">
+                    <div class="featured-img-wrapper">
+                      <img src="../static/img/person/person-f-8.webp" class="featured-img" alt="">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Testimonial Item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row">
+                  <div class="col-lg-8">
+                    <h2>
+                      Quick Emergency Response
+                    </h2>
+                    <p>
+                      The emergency department was fast and compassionate during a very stressful time.
+                    </p>
+                    <div class="profile d-flex align-items-center">
+                      <img src="../static/img/person/person-m-9.webp" class="profile-img" alt="">
+                      <div class="profile-info">
+                        <h3>Matt Brandon</h3>
+                        <span>Freelancer</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 d-none d-lg-block">
+                    <div class="featured-img-wrapper">
+                      <img src="../static/img/person/person-m-9.webp" class="featured-img" alt="">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Testimonial Item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row">
+                  <div class="col-lg-8">
+                    <h2>Clean & Safe Environment</h2>
+                    <p>
+                     The hospital is very clean and organized, which made me feel safe and cared for.
+                    </p>
+                    <div class="profile d-flex align-items-center">
+                      <img src="../static/img/person/person-f-10.webp" class="profile-img" alt="">
+                      <div class="profile-info">
+                        <h3>Jena Karlis</h3>
+                        <span>Store Owner</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 d-none d-lg-block">
+                    <div class="featured-img-wrapper">
+                      <img src="../static/img/person/person-f-10.webp" class="featured-img" alt="">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Testimonial Item -->
+
+          </div>
+
+          <div class="swiper-navigation w-100 d-flex align-items-center justify-content-center">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Featured Testimonials Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+          <!-- Testimonial Item 1 -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="testimonial-item">
+              <div class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p>Booking an appointment online was easy, and the entire process was stress-free.</p>
+              <div class="testimonial-footer">
+                <div class="testimonial-author">
+                  <img src="../static/img/person/person-m-3.webp" alt="Author" class="img-fluid rounded-circle" loading="lazy">
+                  <div>
+                    <h5>Michael Anderson</h5>
+                    <span>Software Developer</span>
+                  </div>
+                </div>
+                <div class="quote-icon">
+                  <i class="bi bi-quote"></i>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Testimonial Item -->
+
+          <!-- Testimonial Item 2 -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="testimonial-item">
+              <div class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p>The maternity ward staff was incredible! They made my delivery experience smooth and comforting.</p>
+              <div class="testimonial-footer">
+                <div class="testimonial-author">
+                  <img src="../static/img/person/person-f-5.webp" alt="Author" class="img-fluid rounded-circle" loading="lazy">
+                  <div>
+                    <h5>Sophia Martinez</h5>
+                    <span>Marketing Specialist</span>
+                  </div>
+                </div>
+                <div class="quote-icon">
+                  <i class="bi bi-quote"></i>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Testimonial Item -->
+
+          <!-- Testimonial Item 3 -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="testimonial-item">
+              <div class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p>The specialists here are outstanding. I felt confident in every step of my treatment.</p>
+              <div class="testimonial-footer">
+                <div class="testimonial-author">
+                  <img src="../static/img/person/person-m-7.webp" alt="Author" class="img-fluid rounded-circle" loading="lazy">
+                  <div>
+                    <h5>David Wilson</h5>
+                    <span>Graphic Designer</span>
+                  </div>
+                </div>
+                <div class="quote-icon">
+                  <i class="bi bi-quote"></i>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Testimonial Item -->
+
+          <!-- Testimonial Item 4 -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="testimonial-item">
+              <div class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p>I loved the personalized care and clear communication throughout my treatment.</p>
+              <div class="testimonial-footer">
+                <div class="testimonial-author">
+                  <img src="../static/img/person/person-f-9.webp" alt="Author" class="img-fluid rounded-circle" loading="lazy">
+                  <div>
+                    <h5>Emily Johnson</h5>
+                    <span>UX Designer</span>
+                  </div>
+                </div>
+                <div class="quote-icon">
+                  <i class="bi bi-quote"></i>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Testimonial Item -->
+
+          <!-- Testimonial Item 5 -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="testimonial-item">
+              <div class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p>The hospital offers top-notch facilities and cutting-edge technology. Truly impressive.</p>
+              <div class="testimonial-footer">
+                <div class="testimonial-author">
+                  <img src="../static/img/person/person-f-11.webp" alt="Author" class="img-fluid rounded-circle" loading="lazy">
+                  <div>
+                    <h5>Olivia Thompson</h5>
+                    <span>Entrepreneur</span>
+                  </div>
+                </div>
+                <div class="quote-icon">
+                  <i class="bi bi-quote"></i>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Testimonial Item -->
+
+          <!-- Testimonial Item 6 -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="testimonial-item">
+              <div class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p>The nurses went above and beyond to make me comfortable and informed during my stay</p>
+              <div class="testimonial-footer">
+                <div class="testimonial-author">
+                  <img src="../static/img/person/person-m-12.webp" alt="Author" class="img-fluid rounded-circle" loading="lazy">
+                  <div>
+                    <h5>James Taylor</h5>
+                    <span>Financial Analyst</span>
+                  </div>
+                </div>
+                <div class="quote-icon">
+                  <i class="bi bi-quote"></i>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Testimonial Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+{% endblock %}
